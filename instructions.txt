@@ -1,0 +1,20 @@
+Asiakas on laajentamassa uudelle markkina-alueelle, ja ennen suurempaa investointia asiakas haluaa varmistaa että Asiakkaan tarjoama palvelu on riittävän hyvä.
+Jotta asiakas pystyy arvioimaan palvelunsa tehokkuutta he tarvitsevat simulaation.
+
+Asiakas on todennut Kimblen toimivan äärimmäisen hyvänä simulaatioympäristönä palvelulleen, ja he haluavat verrata muutamaa erilaista pelistrategiaa keskenään, jotta he tunnistavat parhaan strategian.
+
+Toisin kuin oikeassa Kimblessä, tässä simulaatiossa Kimble on tasajakaumallinen D6-noppa, eli jokainen silmäluku on yhtä todennäköinen saada.
+
+Strategioita
+Fast and Furious: aina kun on mahdollista siirtää nappulaa, priorisoi pisimmällä kentällä olevaa nappulaa ja saattaa sen maaliin
+The Numbers Mason: Saata mahdollisimman moni nappula kentälle, ja kentällä olevista priorisoi etummaista kohti maalia
+Sparrow: Saata mahdollisimman moni nappula kentälle, ja kentällä olevista priorisoi satunnaista nappulaa
+Dark Urge: Aina kun on mahdollista syödä vastustajan nappula syö se. Jos ei, siirrä ensimmäistä kohti maalia
+
+Huomio pelityyleistä: jokainen haluaa aina maksimoida siirrot, eli esim F&F siirtää muitakin nappuloita kuin ensimmäistä, jos ensimmäinen ei voi liikkua tai nappula söisi oman nappulan.
+
+Asiakas ymmärtää että simulaation tekeminen on työläs ja haluavat mahdollisimman nopeasti featureja testattavaksi, joten yksittäisten featurejen saattaminen valmiiksi ja testattavaksi on tärkeämpää kuin kokonaisuuden valmiiksi saaminen.
+
+Aloitetaan simulaation tekemisellä, jossa pelissä on aina 4 pelaajaa kerrallaan. Aluksi jokainen pelaaja on Fast and Furious-tyylin pelaaja. Yksittäinen peli päättyy kun yksi pelaajista saa kaikki 4 hahmoa maaliin.
+
+Simulaation toimiessa, toteutetaan jokin toinen strategia, minkä jälkeen aloitetaan simuloinnit näiden kesken. Asiakas arvioi että 100 000 pelikerran jälkeen on riittävästi dataa tunnistaa strategioiden toimivuus.
